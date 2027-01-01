@@ -1,6 +1,6 @@
 services:
   portainer:
-    image: portainer/portainer-ce:2.45.4-alpine
+    image: portainer/portainer-ce:2.45.6-alpine
     command:
       - "--admin-password-file"
       - "/tmp/portainer_password"
